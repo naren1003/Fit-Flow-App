@@ -2,7 +2,7 @@
 
 A gym management web app with separate portals for **members**, **trainers**, and **admins**. Trainers build personalised workout plans, members log every set live, and the gym tracks attendance and memberships in one place.
 
-**Live demo:** fit-flow-app-ej49.vercel.app
+**Live demo:** https://fit-flow-app-ej49.vercel.app
 
 ---
 
